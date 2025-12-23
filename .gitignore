@@ -1,0 +1,36 @@
+.DS_Store
+Thumbs.db
+
+# Tauri
+src-tauri/target
+src-tauri/WixTools
+
+# Node
+node_modules/
+dist/
+*.log
+.npm
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+
+# Data
+.data/
+*.db
+*.db-shm
+*.db-wal
+
+# Build artifacts
+*.exe
+*.dmg
+*.app
+*.AppImage
+*.deb
+*.rpm
